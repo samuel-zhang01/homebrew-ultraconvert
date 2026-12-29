@@ -2,8 +2,8 @@
 
 # SPDX-License-Identifier: MIT
 cask "ultraconvert" do
-  version "2.2.0"
-  sha256 "e7be124f5cec535637d81defec9d9025bb24fc30df697b9f8192afce2322ed2b"
+  version "2.3.0"
+  sha256 "6e96fe452d319ddd61a26e60fca28119cc20693f9d1206874aed8783a7bacd3f"
 
   url "https://github.com/samuel-zhang01/UltraConvert/releases/download/v#{version}/UltraConvert-#{version}-update-macos-universal.zip"
   name "UltraConvert"

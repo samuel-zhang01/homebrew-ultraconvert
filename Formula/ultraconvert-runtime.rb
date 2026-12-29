@@ -6,8 +6,8 @@ class UltraconvertRuntime < Formula
 
   desc "Local conversion engines and Python runtime for UltraConvert"
   homepage "https://github.com/samuel-zhang01/UltraConvert"
-  url "https://github.com/samuel-zhang01/UltraConvert/releases/download/v2.2.0/UltraConvert-2.2.0-source.tar.gz"
-  sha256 "7f4db3adf907b2215c287ffda17224f4593725a01b8df67f754a9c7ea83910e2"
+  url "https://github.com/samuel-zhang01/UltraConvert/releases/download/v2.3.0/UltraConvert-2.3.0-source.tar.gz"
+  sha256 "d19b8898553a10d2f0ffe4c802c002f02f4bf022d703d99525a31e4d9077a9aa"
   license "MIT"
 
   depends_on "ffmpeg-full"
@@ -17,6 +17,7 @@ class UltraconvertRuntime < Formula
   depends_on "mac"
   depends_on macos: :ventura
   depends_on "pandoc"
+  depends_on "poppler"
   depends_on "python@3.15"
 
   resource "pyyaml" do
