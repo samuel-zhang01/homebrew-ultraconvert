@@ -6,8 +6,8 @@ class UltraconvertRuntime < Formula
 
   desc "Local conversion engines and Python runtime for UltraConvert"
   homepage "https://github.com/samuel-zhang01/UltraConvert"
-  url "https://github.com/samuel-zhang01/UltraConvert/releases/download/v1.9.3/UltraConvert-1.9.3-source.tar.gz"
-  sha256 "88122ebabcc629133ab1fb2d4c85fd8c2c4abfe16aa72f6bc6b341915adbe29e"
+  url "https://github.com/samuel-zhang01/UltraConvert/releases/download/v2.0.0/UltraConvert-2.0.0-source.tar.gz"
+  sha256 "7d07b6cb6831cccf3b4536cc61ebb2969836552891b3ee3f3af570c9222e8ec1"
   license "MIT"
 
   depends_on "ffmpeg-full"
